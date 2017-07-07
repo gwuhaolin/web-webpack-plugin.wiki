@@ -3,3 +3,5 @@
 WebPlugin的功能是为一个单页应用生成一个对应的HTML文件，你只需要提供一个模版以及告诉WebPlugin哪些chunk需要被注入到模版里去，WebPlugin就会按照你的意思自动生成一个可在浏览器里运行的HTML文件。
 
 AutoWebPlugin是找出一个大目录下多个子目录，把每个子目录看成一个SPA。为每个SPA自动生成一个chunk
+
+TODO
